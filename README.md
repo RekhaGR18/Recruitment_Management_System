@@ -30,7 +30,7 @@ This project simulates a real-world hiring platform where candidates can apply f
 4. Open [phpMyAdmin](http://localhost/phpmyadmin).  
 5. Create a new database named `recruitment_db`.  
 6. Import the SQL file provided in `/database/recruitment.sql`.  
-7. Run the project in your browser:
+7. Run the project in your browser:https://github.com/RekhaGR18/Recruitment_Management_System.git
 
 
 ---
